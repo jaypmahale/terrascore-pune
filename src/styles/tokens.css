@@ -1,0 +1,37 @@
+:root {
+  /* Primary Palette */
+  --ts-soft-white: #F0F1EC;
+  --ts-mist-grey: #D9DED6;
+  --ts-eucalyptus: #8B9B8D;
+  --ts-forest-green: #356B50;
+  --ts-deep-ink: #202923;
+
+  /* Supporting Accent Palette (Restrained Semantic Usage) */
+  --ts-muted-coral: #B66E64;
+  --ts-soft-ochre: #B69B61;
+  --ts-dusty-blue: #718D9A;
+  --ts-periwinkle: #5B6AD0;
+  --ts-periwinkle-deep: #3E4CA8;
+  --ts-muted-lavender: #85819A;
+  --ts-pale-sage: #B7C2B8;
+
+  /* Surfaces & Hairlines */
+  --ts-surface-elevated: #FAFAF7;
+  --ts-border-hairline: rgba(32, 41, 35, 0.10);
+  --ts-border-strong: rgba(32, 41, 35, 0.22);
+
+  /* Spacing Scale */
+  --ts-space-1: 4px;
+  --ts-space-2: 8px;
+  --ts-space-3: 12px;
+  --ts-space-4: 16px;
+  --ts-space-6: 24px;
+  --ts-space-8: 32px;
+  --ts-space-12: 48px;
+  --ts-space-16: 64px;
+  --ts-space-20: 80px;
+  --ts-space-24: 96px;
+
+  /* Motion */
+  --ts-ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

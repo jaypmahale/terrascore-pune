@@ -1,0 +1,2733 @@
+[
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Babhulasar Budruk",
+    "village_value": "6036",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 5 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "5",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1107000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1313000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1516000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1752500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1966000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2166500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2362500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "3504500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Chandoh",
+    "village_value": "6037",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Chinchani",
+    "village_value": "6064",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Dhumalwadi",
+    "village_value": "48307",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 5 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "5",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1107000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1313000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1516000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1752500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1966000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2166500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2362500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "3504500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Dhumalwadi",
+    "village_value": "44837",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Dongargan",
+    "village_value": "6029",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Ganegaon Dumala",
+    "village_value": "6050",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 5 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "5",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1107000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1313000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1516000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1752500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1966000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2166500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2362500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "3504500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Ganegaon Khalasa",
+    "village_value": "6108",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 7 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 4063500 हेक्टर जिरायत शेत जमिन 1.26-2.50 4067500 हेक्टर जिरायत शेत जमिन 2.51-5.00 4071500 हेक्टर जिरायत शेत जमिन 5.01-7.50 4075500 हेक्टर जिरायत शेत जमिन 7.51-10.00 4079500 हेक्टर जिरायत शेत जमिन 10.01-12.50 4083500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 4093500 हेक्टर ऊस शेती 0-7.50 5716500 हेक्टर 1 2 3 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "7",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 4063500 हेक्टर जिरायत शेत जमिन 1.26-2.50 4067500 हेक्टर जिरायत शेत जमिन 2.51-5.00 4071500 हेक्टर जिरायत शेत जमिन 5.01-7.50 4075500 हेक्टर जिरायत शेत जमिन 7.51-10.00 4079500 हेक्टर जिरायत शेत जमिन 10.01-12.50 4083500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 4093500 हेक्टर ऊस शेती 0-7.50 5716500 हेक्टर 1 2 3"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "4063500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "4067500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "4071500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "4075500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "4079500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "4083500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "4093500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "5716500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Gunat",
+    "village_value": "6091",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Ichakewadi",
+    "village_value": "6061",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Jambut",
+    "village_value": "6069",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Kathapur Khurd",
+    "village_value": "6019",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Kavathe",
+    "village_value": "6025",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Khairenagar",
+    "village_value": "6082",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Kolgaon Dolas",
+    "village_value": "6027",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Kuruli",
+    "village_value": "6067",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Malwadi",
+    "village_value": "6093",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Dingrajwadi",
+    "village_value": "7713",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Inamgaon",
+    "village_value": "7716",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Kondhapuri",
+    "village_value": "7707",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Koregaon Bhima",
+    "village_value": "7712",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Mandavagan Pharata",
+    "village_value": "7715",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Ranjangaon Ganpati",
+    "village_value": "44931",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Sanaswadi",
+    "village_value": "7711",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Shikrapur",
+    "village_value": "7708",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Shirur Gramin",
+    "village_value": "7714",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Talegaon Dhamadhere",
+    "village_value": "7709",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mauje : Vadhu Budruk",
+    "village_value": "7710",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Mhase Budruk",
+    "village_value": "6065",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Munjalwadi",
+    "village_value": "6040",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Nimgaon Dude",
+    "village_value": "6021",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Nirvi",
+    "village_value": "6038",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Phakate",
+    "village_value": "6015",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Pharatavadi",
+    "village_value": "45132",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 5 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "5",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1107000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1313000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1516000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1752500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1966000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2166500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2362500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "3504500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Pimpalasuti",
+    "village_value": "6060",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Pimpalekhalasa",
+    "village_value": "6096",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 6 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1294500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1508000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1724500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1984500 हेक्टर जिरायत शेत जमिन 7.51-10.00 2182000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2377500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2617500 हेक्टर ऊस शेती 0-7.50 4066000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "6",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1294500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1508000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1724500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1984500 हेक्टर जिरायत शेत जमिन 7.51-10.00 2182000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2377500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2617500 हेक्टर ऊस शेती 0-7.50 4066000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1294500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1508000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1724500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1984500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "2182000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2377500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2617500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "4066000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Pimparkhed",
+    "village_value": "6034",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Ravadewadi",
+    "village_value": "6018",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Sabalewadi",
+    "village_value": "6103",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Sadalgaon",
+    "village_value": "6070",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Savindane",
+    "village_value": "6051",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Sharadwadi",
+    "village_value": "6006",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Shindewadi",
+    "village_value": "6046",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Shindodi",
+    "village_value": "6074",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Shirasgaon Kata",
+    "village_value": "6045",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 5 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "5",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1107000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1313000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1516000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1752500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1966000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2166500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2362500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "3504500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Shirur Nagarpalika",
+    "village_value": "292",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [
+      {
+        "survey_description": "1.1 - महात्मा गांधी रोड राम आळी",
+        "open_land_rate": "4580",
+        "residential_flat_rate": "33580",
+        "office_rate": "38620",
+        "shop_rate": "49030",
+        "industrial_rate": "0",
+        "unit": "चौ. मीटर"
+      },
+      {
+        "survey_description": "1.2 - महात्मा गांधी रोड कापड बाजार",
+        "open_land_rate": "6590",
+        "residential_flat_rate": "32780",
+        "office_rate": "37700",
+        "shop_rate": "55850",
+        "industrial_rate": "0",
+        "unit": "चौ. मीटर"
+      },
+      {
+        "survey_description": "1.3 - महात्मा गांधी रोड अडत बाजार",
+        "open_land_rate": "7780",
+        "residential_flat_rate": "36780",
+        "office_rate": "42300",
+        "shop_rate": "55850",
+        "industrial_rate": "0",
+        "unit": "चौ. मीटर"
+      },
+      {
+        "survey_description": "1.4 - महात्मा गांधी रोड मुंबई बाजार",
+        "open_land_rate": "5350",
+        "residential_flat_rate": "32790",
+        "office_rate": "37710",
+        "shop_rate": "49370",
+        "industrial_rate": "0",
+        "unit": "चौ. मीटर"
+      },
+      {
+        "survey_description": "1.5  -  महात्मा गांधी रोड कामाठीपुरा",
+        "open_land_rate": "2420",
+        "residential_flat_rate": "29990",
+        "office_rate": "34490",
+        "shop_rate": "37490",
+        "industrial_rate": "0",
+        "unit": "चौ. मीटर"
+      }
+    ],
+    "rural_rows": []
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Takalihaji",
+    "village_value": "6013",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 3 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "3",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 866000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1008000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1154000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1356000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1560500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1763500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1937000 हेक्टर ऊस शेती 0-7.50 2711000 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "866000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1008000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1154000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1356000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1560500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1763500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1937000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2711000",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Tandali",
+    "village_value": "6028",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 5 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "5",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 1107000 हेक्टर जिरायत शेत जमिन 1.26-2.50 1313000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1516000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1752500 हेक्टर जिरायत शेत जमिन 7.51-10.00 1966000 हेक्टर जिरायत शेत जमिन 10.01-12.50 2166500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2362500 हेक्टर ऊस शेती 0-7.50 3504500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "1107000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1313000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1516000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1752500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1966000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "2166500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2362500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "3504500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Vadaner Khurd",
+    "village_value": "6010",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 2 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "2",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 763000 हेक्टर जिरायत शेत जमिन 1.26-2.50 889000 हेक्टर जिरायत शेत जमिन 2.51-5.00 1017000 हेक्टर जिरायत शेत जमिन 5.01-7.50 1219000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1414500 हेक्टर जिरायत शेत जमिन 10.01-12.50 1611500 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 1767500 हेक्टर ऊस शेती 0-7.50 2437500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "763000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "889000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1017000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1219000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1414500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1611500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "1767500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2437500",
+        "unit": "हेक्टर"
+      }
+    ]
+  },
+  {
+    "district": "Pune",
+    "taluka": "Shirur",
+    "taluka_value": "62",
+    "village": "Vadgaon Rasai",
+    "village_value": "6062",
+    "urban_area": null,
+    "urban_value": null,
+    "retrieved": "2026-12-24",
+    "url": "https://igreval.maharashtra.gov.in/eASR2.0/eASRCommon.aspx?hDistName=Pune",
+    "urban_rows": [],
+    "rural_rows": [
+      {
+        "assessment_type": "Vibhag Number 4 Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2 ** Select Year **",
+        "assessment_range": "Vibhag Number",
+        "rate_inr": "4",
+        "unit": "Assesment Type Assesment Range Rate Rs/- Unit जिरायत शेत जमिन 0-1.25 972500 हेक्टर जिरायत शेत जमिन 1.26-2.50 1142500 हेक्टर जिरायत शेत जमिन 2.51-5.00 1296500 हेक्टर जिरायत शेत जमिन 5.01-7.50 1500000 हेक्टर जिरायत शेत जमिन 7.51-10.00 1707000 हेक्टर जिरायत शेत जमिन 10.01-12.50 1918000 हेक्टर जिरायत शेत जमिन 12.51-च्या पुढे 2116000 हेक्टर ऊस शेती 0-7.50 2999500 हेक्टर 1 2"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "0-1.25",
+        "rate_inr": "972500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "1.26-2.50",
+        "rate_inr": "1142500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "2.51-5.00",
+        "rate_inr": "1296500",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "5.01-7.50",
+        "rate_inr": "1500000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "7.51-10.00",
+        "rate_inr": "1707000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "10.01-12.50",
+        "rate_inr": "1918000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "जिरायत शेत जमिन",
+        "assessment_range": "12.51-च्या पुढे",
+        "rate_inr": "2116000",
+        "unit": "हेक्टर"
+      },
+      {
+        "assessment_type": "ऊस शेती",
+        "assessment_range": "0-7.50",
+        "rate_inr": "2999500",
+        "unit": "हेक्टर"
+      }
+    ]
+  }
+]

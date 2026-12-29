@@ -1,0 +1,147 @@
+﻿taluka,village,urban_area,locality_key,n_survey_rows,median_residential_sqft,mean_residential_sqft,min_residential_sqft,max_residential_sqft,median_residential_sqm
+Ambegaon,Manchar,,Manchar | ,5,2694.19,2696.608,2668.18,2734.14,29000.0
+Baramati,Malegaon (Malegaon Nagarpanchayat),,Malegaon (Malegaon Nagarpanchayat) | ,3,2788.02,2784.6133333333332,2757.36,2808.46,30010.0
+Baramati,Mauje : Baramati Nagar Parishad (vadhiv Kshetra Tadulwadi),,Mauje : Baramati Nagar Parishad (vadhiv Kshetra Tadulwadi) | ,3,2206.45,2185.3933333333334,2093.11,2256.62,23750.0
+Baramati,Mauje: Baramati,,Mauje: Baramati | ,4,2797.7799999999997,2799.8675000000003,2604.07,2999.84,30115.0
+Baramati,Mauje: Baramati Nagar Parishad (Wadhiv Kshetra Baramati),,Mauje: Baramati Nagar Parishad (Wadhiv Kshetra Baramati) | ,4,2648.205,2623.1225,2487.95,2708.13,28505.0
+Baramati,Mauje: Baramati Nagar Parishad (Wadhiv Kshetra Jalochi),,Mauje: Baramati Nagar Parishad (Wadhiv Kshetra Jalochi) | ,5,2421.98,2404.518,2198.09,2599.43,26070.0
+Baramati,Mauje: Baramati Nagar Parishad (Wadhiv Kshetra Rui),,Mauje: Baramati Nagar Parishad (Wadhiv Kshetra Rui) | ,3,2287.28,2292.85,2231.53,2359.74,24620.0
+Baramati,Mauje: Baramati Ward No.1(Baramati Nagar parishad,,Mauje: Baramati Ward No.1(Baramati Nagar parishad | ,4,2644.0249999999996,2649.3675,2603.15,2706.27,28460.0
+Baramati,Mauje: Baramati Ward No.2(Baramati Nagar parishad,,Mauje: Baramati Ward No.2(Baramati Nagar parishad | ,5,3090.89,3016.3779999999997,2654.24,3379.82,33270.0
+Baramati,Mauje: Baramati Ward No.3 (Baramati Nagar parishad),,Mauje: Baramati Ward No.3 (Baramati Nagar parishad) | ,5,3297.13,3216.494,2631.95,3692.9,35490.0
+Baramati,Mauje: Baramati Ward No.4(Baramati Nagar parishad,,Mauje: Baramati Ward No.4(Baramati Nagar parishad | ,5,3150.35,3198.8419999999996,2946.89,3430.91,33910.0
+Baramati,Mauje: Baramati Ward No.5(Baramati Nagar parishad),,Mauje: Baramati Ward No.5(Baramati Nagar parishad) | ,4,3141.52,3048.1525,2612.44,3297.13,33815.0
+Baramati,Mauje: Baramati Ward No.6(Baramati Nagar parishad),,Mauje: Baramati Ward No.6(Baramati Nagar parishad) | ,2,2537.645,2537.645,2489.8,2585.49,27315.0
+Baramati,Yelewasti(Malegaon Nagarpanchayat),,Yelewasti(Malegaon Nagarpanchayat) | ,3,2589.21,2587.0433333333335,2582.71,2589.21,27870.0
+Bhor,Bhor Nagarparishad,,Bhor Nagarparishad | ,5,2625.44,2578.9900000000002,2430.35,2685.83,28260.0
+Daund,Daund Nagarpalika,,Daund Nagarpalika | ,5,2549.26,2680.252,2432.2,3352.87,27440.0
+Haveli,Akurdi,,Akurdi | ,5,5613.21,5798.272,4988.9,6676.02,60420.0
+Haveli,Aundh,,Aundh | ,5,12204.68,12039.872,11508.84,12426.72,131370.0
+Haveli,Autade Handewadi,,Autade Handewadi | ,5,4981.47,4995.030000000001,4932.23,5081.8,53620.0
+Haveli,Balevadi,,Balevadi | ,4,7685.41,7462.675,5165.41,9314.47,82725.0
+Haveli,Baner,,Baner | ,5,7829.88,8032.406,7019.76,9220.64,84280.0
+Haveli,Bhosari Vibhag,,Bhosari Vibhag | ,5,4490.94,4736.946,4164.85,6042.42,48340.0
+Haveli,Bopakhel,,Bopakhel | ,2,4319.0650000000005,4319.0650000000005,3851.76,4786.37,46490.0
+Haveli,Bopodi,,Bopodi | ,5,7120.1,7429.648000000001,6455.84,8886.18,76640.0
+Haveli,Borhadwadi,,Borhadwadi | ,5,5443.19,5396.0,5086.45,5842.68,58590.0
+Haveli,Chikhali,,Chikhali | ,5,4996.33,5131.784,4705.54,5833.39,53780.0
+Haveli,Chinchwad,,Chinchwad | ,5,6182.7,6467.174,5766.5,7303.12,66550.0
+Haveli,Choviswadi,,Choviswadi | ,2,4711.115,4711.115,4541.1,4881.13,50710.0
+Haveli,Dapodi,,Dapodi | ,4,5709.83,5612.5125,4796.59,6233.8,61460.0
+Haveli,Dehu (Malinagar) Nagar Panchayat,,Dehu (Malinagar) Nagar Panchayat | ,3,4432.41,4298.009999999999,4029.21,4432.41,47710.0
+Haveli,Dehu (Vithalnagar) Nagar Panchayat,,Dehu (Vithalnagar) Nagar Panchayat | ,2,4065.905,4065.905,3707.76,4424.05,43765.0
+Haveli,Dehu Nagar Panchyat,,Dehu Nagar Panchyat | ,3,4708.33,4663.426666666666,4573.62,4708.33,50680.0
+Haveli,Dhanakavadi,,Dhanakavadi | ,4,4637.26,5346.110000000001,4093.31,8016.61,49915.0
+Haveli,Dhanori,,Dhanori | ,5,6016.41,5458.802000000001,2623.58,6596.12,64760.0
+Haveli,Dhayari,,Dhayari | ,4,5664.305,5778.3425,5205.36,6579.4,60970.0
+Haveli,Dighi,,Dighi | ,2,4908.54,4908.54,4521.6,5295.48,52835.0
+Haveli,Dudulgaon,,Dudulgaon | ,3,4649.8,4684.173333333333,4554.11,4848.61,50050.0
+Haveli,Fursungi,,Fursungi | ,5,4575.48,4715.575999999999,4092.38,5177.49,49250.0
+Haveli,Ghorapadi,,Ghorapadi | ,5,9695.37,10921.506,8240.51,16675.18,104360.0
+Haveli,Hadapasar,,Hadapasar | ,5,6780.07,6831.352000000001,5846.39,7565.1,72980.0
+Haveli,Hingane (Budruk) Karvenagar,,Hingane (Budruk) Karvenagar | ,4,8783.064999999999,9283.5775,8112.3,11455.88,94540.0
+Haveli,Hingane Khurd,,Hingane Khurd | ,4,6546.885,5819.9175,3405.83,6780.07,70470.0
+Haveli,Kalas,,Kalas | ,5,5532.38,4915.320000000001,3567.48,5586.27,59550.0
+Haveli,Katraj,,Katraj | ,4,5023.275,4935.2475,3443.92,6250.52,54070.0
+Haveli,Kharadi,,Kharadi | ,5,6820.02,6141.454,3961.39,8077.0,73410.0
+Haveli,Kivale,,Kivale | ,5,4986.11,5058.389999999999,4482.58,5521.23,53670.0
+Haveli,Kondhava Khurd,,Kondhava Khurd | ,5,5709.83,5782.66,4294.91,7198.13,61460.0
+Haveli,Kothrud,,Kothrud | ,5,11291.45,10902.368,7629.21,12866.15,121540.0
+Haveli,Lohgaon,,Lohgaon | ,5,8591.68,8388.594000000001,7630.13,9125.87,92480.0
+Haveli,Mahanmadwadi,,Mahanmadwadi | ,5,6014.55,5865.902,4350.65,6910.13,64740.0
+Haveli,Mamuradi,,Mamuradi | ,3,4280.05,4352.203333333334,4126.76,4649.8,46070.0
+Haveli,Moshi,,Moshi | ,5,5136.61,5072.696,4853.26,5230.45,55290.0
+Haveli,Mundhawa,,Mundhawa | ,5,7866.11,7566.404,5996.9,8806.29,84670.0
+Haveli,Nigadi,,Nigadi | ,4,5426.475,5494.0599999999995,4631.22,6492.07,58410.0
+Haveli,Pashan,,Pashan | ,3,7601.33,7064.349999999999,5836.17,7755.55,81820.0
+Haveli,Pimpale Gurav,,Pimpale Gurav | ,4,6093.049999999999,5734.2125,4210.37,6540.38,65585.0
+Haveli,Pimpale Nilakh,,Pimpale Nilakh | ,4,6208.25,6342.2625,5378.16,7574.39,66825.0
+Haveli,Pimpale Saudagar,,Pimpale Saudagar | ,4,7865.174999999999,7318.44,4867.19,8676.22,84660.0
+Haveli,Pimpari Vaghere Pimpri Camp,,Pimpari Vaghere Pimpri Camp | ,5,6035.92,6229.342,5157.05,7734.19,64970.0
+Haveli,Pune City,एरंडवणा,Pune City | एरंडवणा,5,14109.2,13554.568,10314.11,15328.09,151870.0
+Haveli,Pune City,कसबा पेठ,Pune City | कसबा पेठ,5,6720.61,6703.145999999999,5400.46,7639.42,72340.0
+Haveli,Pune City,खडकी कॅन्टोनमेंट,Pune City | खडकी कॅन्टोनमेंट,5,4168.56,4508.032,3999.48,5940.23,44870.0
+Haveli,Pune City,गंज पेठ,Pune City | गंज पेठ,5,5197.93,5142.002,4573.62,5801.8,55950.0
+Haveli,Pune City,गणेश पेठ,Pune City | गणेश पेठ,5,6155.76,6269.29,5486.86,6913.85,66260.0
+Haveli,Pune City,गुरुवार पेठ,Pune City | गुरुवार पेठ,5,5864.97,5757.0199999999995,5328.92,6322.06,63130.0
+Haveli,Pune City,गुलटेकडी,Pune City | गुलटेकडी,5,9883.96,9605.438,8081.64,10794.41,106390.0
+Haveli,Pune City,घोरपडे पेठ,Pune City | घोरपडे पेठ,5,5575.12,5607.446,4867.19,6368.51,60010.0
+Haveli,Pune City,दत्तवाडी,Pune City | दत्तवाडी,5,9777.13,9632.756,8623.27,10246.29,105240.0
+Haveli,Pune City,नवी पेठ,Pune City | नवी पेठ,5,9777.13,9632.756,8623.27,10246.29,105240.0
+Haveli,Pune City,नाना पेठ,Pune City | नाना पेठ,5,6240.3,6060.814,5060.43,6448.41,67170.0
+Haveli,Pune City,नारायण पेठ,Pune City | नारायण पेठ,5,8072.35,8908.296,7623.63,11535.78,86890.0
+Haveli,Pune City,पर्वती,Pune City | पर्वती,5,8992.09,9162.292,8065.85,10736.81,96790.0
+Haveli,Pune City,पुणे कॅन्टोनमेंट,Pune City | पुणे कॅन्टोनमेंट,5,9126.8,8921.114,7783.42,9698.16,98240.0
+Haveli,Pune City,बिबवेवाडी,Pune City | बिबवेवाडी,5,8854.6,9077.194,7566.96,10923.55,95310.0
+Haveli,Pune City,बुधवार पेठ,Pune City | बुधवार पेठ,5,6702.03,7032.2080000000005,6171.55,8896.4,72140.0
+Haveli,Pune City,भवानी पेठ,Pune City | भवानी पेठ,5,6664.87,6842.13,6275.61,7536.3,71740.0
+Haveli,Pune City,मंगळवार पेठ,Pune City | मंगळवार पेठ,5,5156.12,5591.096,4946.16,6804.23,55500.0
+Haveli,Pune City,रविवार पेठ,Pune City | रविवार पेठ,5,7262.24,7037.228,5987.61,7875.4,78170.0
+Haveli,Pune City,रास्ता पेठ,Pune City | रास्ता पेठ,5,6636.07,6657.994000000001,5596.48,7278.96,71430.0
+Haveli,Pune City,शनिवार पेठ,Pune City | शनिवार पेठ,5,8302.75,8553.962,7688.66,9518.85,89370.0
+Haveli,Pune City,शिवाजीनगर (भांबुर्डा),Pune City | शिवाजीनगर (भांबुर्डा),5,12089.48,11813.748,10868.74,12346.83,130130.0
+Haveli,Pune City,शुक्रवार पेठ,Pune City | शुक्रवार पेठ,5,7454.55,7425.192,6783.79,8325.05,80240.0
+Haveli,Pune City,सदाशिव पेठ,Pune City | सदाशिव पेठ,5,9777.13,9632.756,8623.27,10246.29,105240.0
+Haveli,Pune City,सोमवार पेठ,Pune City | सोमवार पेठ,5,6761.49,6771.152,5951.37,7885.62,72780.0
+Haveli,Rahatani/Kalewadi,,Rahatani/Kalewadi | ,4,5941.155000000001,5952.5375,4634.94,7292.9,63950.0
+Haveli,Ravet,,Ravet | ,4,6228.225,6033.360000000001,5079.01,6597.98,67040.0
+Haveli,Sangavi,,Sangavi | ,4,5263.43,5393.4925,4594.06,6453.05,56655.0
+Haveli,Shivane,,Shivane | ,5,4162.99,3916.2380000000003,3310.14,4234.52,44810.0
+Haveli,Talavade,,Talavade | ,5,3770.01,3738.608,3365.88,4020.85,40580.0
+Haveli,Uruli Dewachi,,Uruli Dewachi | ,4,3796.49,3792.7725,3691.97,3886.14,40865.0
+Haveli,Vadgaon Budruk,,Vadgaon Budruk | ,4,4803.555,4706.705,3147.56,6072.15,51705.0
+Haveli,Vadgaon Khurd,,Vadgaon Khurd | ,4,6399.165,5966.7025,3772.8,7295.68,68880.0
+Haveli,Vadgaon Sheri (Ram wadi),,Vadgaon Sheri (Ram wadi) | ,5,6415.89,5915.144,3595.35,7627.35,69060.0
+Haveli,Vadmukhwadi (Holichiwadi),,Vadmukhwadi (Holichiwadi) | ,2,4937.8,4937.8,4715.76,5159.84,53150.0
+Haveli,Vanwadi,,Vanwadi | ,5,7775.06,7540.0160000000005,6437.26,8858.31,83690.0
+Haveli,Vibhagache Nav : (V.No.69) Kirkatwadi Nvayne Samavisht (Pune Mahanagarpalika ),,Vibhagache Nav : (V.No.69) Kirkatwadi Nvayne Samavisht (Pune Mahanagarpalika ) | ,5,4686.03,4650.358,4420.33,4862.55,50440.0
+Haveli,Vibhagache Nav : (V.No.74) Nanded Nvayne Samavisht (Pune Mahanagarpalika ),,Vibhagache Nav : (V.No.74) Nanded Nvayne Samavisht (Pune Mahanagarpalika ) | ,5,4856.98,4843.786,3943.74,6597.98,52280.0
+Haveli,Vibhagache Nav : (V.No.86) Wagholi Nvayne Samavisht (Pune Mahanagarpalika ),,Vibhagache Nav : (V.No.86) Wagholi Nvayne Samavisht (Pune Mahanagarpalika ) | ,5,5642.94,5698.496,5633.65,5930.01,60740.0
+Haveli,Vibhagache Nav Vi.kr 47 Kondhve Budruk) Pune Mahanagar palika,,Vibhagache Nav Vi.kr 47 Kondhve Budruk) Pune Mahanagar palika | ,5,5314.06,4827.806,2743.43,5699.61,57200.0
+Haveli,Vibhagache Nav vi.Kr.46  Ambegaon Khurd (Pune Mahanagarpalika),,Vibhagache Nav vi.Kr.46  Ambegaon Khurd (Pune Mahanagarpalika) | ,2,4811.455,4811.455,4766.86,4856.05,51790.0
+Haveli,Vibhagache Nav vi.Kr.53 Ambegaon Budruk(Pune Mahanagarpalika),,Vibhagache Nav vi.Kr.53 Ambegaon Budruk(Pune Mahanagarpalika) | ,3,6007.12,6163.813333333334,5545.39,6938.93,64660.0
+Haveli,Vibhagache Nav:(V.No.70) Pisoli Nvayne Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.70) Pisoli Nvayne Samavisht(Pune Mahanagarpalika) | ,5,4945.23,4959.354,4804.95,5216.51,53230.0
+Haveli,Vibhagache Nav:(V.No.71) Kondhawe Dhawade Nvayne Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.71) Kondhawe Dhawade Nvayne Samavisht(Pune Mahanagarpalika) | ,5,4453.78,4534.044,4048.72,5120.82,47940.0
+Haveli,Vibhagache Nav:(V.No.72) Kopre Kondhwe Nvayne Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.72) Kopre Kondhwe Nvayne Samavisht(Pune Mahanagarpalika) | ,5,3352.87,3352.87,3352.87,3352.87,36090.0
+Haveli,Vibhagache Nav:(V.No.73) Khadakwasla Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.73) Khadakwasla Navyane Samavisht(Pune Mahanagarpalika) | ,5,4241.03,4135.86,3665.96,4455.63,45650.0
+Haveli,Vibhagache Nav:(V.No.75) Manjri Bk Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.75) Manjri Bk Navyane Samavisht(Pune Mahanagarpalika) | ,5,4821.67,4974.773999999999,3899.14,6126.96,51900.0
+Haveli,Vibhagache Nav:(V.No.76) Nerhe Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.76) Nerhe Navyane Samavisht(Pune Mahanagarpalika) | ,5,4856.05,4819.626,4541.1,4945.23,52270.0
+Haveli,Vibhagache Nav:(V.No.77) Holkarwadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.77) Holkarwadi Navyane Samavisht(Pune Mahanagarpalika) | ,5,3066.73,3042.392,2913.44,3159.64,33010.0
+Haveli,Vibhagache Nav:(V.No.79)Wadachi Wadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.79)Wadachi Wadi Navyane Samavisht(Pune Mahanagarpalika) | ,5,3370.53,3438.1620000000003,3370.53,3539.61,36280.0
+Haveli,Vibhagache Nav:(V.No.80) Shewalewadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.80) Shewalewadi Navyane Samavisht(Pune Mahanagarpalika) | ,4,5240.205,4867.1975,3613.93,5374.45,56405.0
+Haveli,Vibhagache Nav:(V.No.81)Mangdewadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.81)Mangdewadi Navyane Samavisht(Pune Mahanagarpalika) | ,5,3020.28,2999.284,2959.89,3020.28,32510.0
+Haveli,Vibhagache Nav:(V.No.82)Bhilarewadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.82)Bhilarewadi Navyane Samavisht(Pune Mahanagarpalika) | ,5,3983.69,3951.916,3824.82,3983.69,42880.0
+Haveli,Vibhagache Nav:(V.No.83) Gujar Nimbalkarwadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.83) Gujar Nimbalkarwadi Navyane Samavisht(Pune Mahanagarpalika) | ,5,3080.67,3099.6220000000003,3035.15,3220.95,33160.0
+Haveli,Vibhagache Nav:(V.No.84) Jambhulwadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.84) Jambhulwadi Navyane Samavisht(Pune Mahanagarpalika) | ,5,3181.93,3213.89,3181.93,3341.73,34250.0
+Haveli,Vibhagache Nav:(V.No.85) Kolewadi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.85) Kolewadi Navyane Samavisht(Pune Mahanagarpalika) | ,2,3181.93,3181.93,3181.93,3181.93,34250.0
+Haveli,Vibhagache Nav:(V.No.87)Nandoshi Navyane Samavisht(Pune Mahanagarpalika),,Vibhagache Nav:(V.No.87)Nandoshi Navyane Samavisht(Pune Mahanagarpalika) | ,1,3214.45,3214.45,3214.45,3214.45,34600.0
+Haveli,Vibhagache nav Vi.kr 23)Chrholi Buduruk (June numberprmane)Pimpri Chinchwad Mahanagarpalika,,Vibhagache nav Vi.kr 23)Chrholi Buduruk (June numberprmane)Pimpri Chinchwad Mahanagarpalika | ,1,3968.82,3968.82,3968.82,3968.82,42720.0
+Haveli,Vibhagache nav vi.kr 49) Undri Pune Mahanagarpalika,,Vibhagache nav vi.kr 49) Undri Pune Mahanagarpalika | ,4,6380.59,6209.88,5029.78,7048.56,68680.0
+Haveli,Vibhagache nav vi.kr 65)Yevalewadi  Pune Mahanagarpalika,,Vibhagache nav vi.kr 65)Yevalewadi  Pune Mahanagarpalika | ,3,4500.23,4084.9500000000003,3180.07,4574.55,48440.0
+Haveli,Waraje,,Waraje | ,5,6023.84,5840.447999999999,5112.46,6405.67,64840.0
+Haveli,Yeravada,,Yeravada | ,5,8570.31,9029.814,7503.79,12516.84,92250.0
+Indapur,Nagar Parishad Indapur,,Nagar Parishad Indapur | ,5,3015.64,2981.078,2641.24,3218.16,32460.0
+Junnar,Mauje: Junnar,,Mauje: Junnar | ,5,2599.43,2706.642,2467.51,3024.0,27980.0
+Khed,Alandi  Nagarparishad,,Alandi  Nagarparishad | ,5,3231.17,3560.048,3115.97,4760.36,34780.0
+Khed,Mau. Chakan (Chakan Nagarparishad),,Mau. Chakan (Chakan Nagarparishad) | ,5,3575.84,3671.904,3284.13,4113.75,38490.0
+Khed,Mauje :Rajgurunagar (Rajgurunagar Nagarpalika),,Mauje :Rajgurunagar (Rajgurunagar Nagarpalika) | ,5,2791.74,2814.964,2696.98,2978.47,30050.0
+Maval,Mauje : Bhusi,,Mauje : Bhusi | ,2,4617.75,4617.75,3804.38,5431.12,49705.0
+Maval,Mauje : Khandala,,Mauje : Khandala | ,4,4092.845,4164.8475,3705.91,4767.79,44055.0
+Maval,Mauje : Nanggaon - Bhangarwadi,,Mauje : Nanggaon - Bhangarwadi | ,1,5422.76,5422.76,5422.76,5422.76,58370.0
+Maval,Mauje : Talegaon,,Mauje : Talegaon | ,5,3893.57,4272.802000000001,3647.38,5287.12,41910.0
+Maval,Mauje : Tungarli,,Mauje : Tungarli | ,5,4992.61,4728.21,3898.22,5635.5,53740.0
+Maval,Mauje : Valavan,,Mauje : Valavan | ,5,4653.52,4774.664,3966.03,5544.46,50090.0
+Maval,Mauje: Lonavala,,Mauje: Lonavala | ,5,4840.25,5017.698,4304.2,6083.3,52100.0
+Maval,Nagargaon,,Nagargaon | ,4,4262.395,4330.445,3457.85,5339.14,45880.0
+Maval,Vadgaon (Mawal) Nagar Panchayat,,Vadgaon (Mawal) Nagar Panchayat | ,3,3768.15,3541.4666666666667,2934.81,3921.44,40560.0
+Mulshi,(Vi.kr.67) Sus Nwayne Samavisht (Pune Mahanagarpalika),,(Vi.kr.67) Sus Nwayne Samavisht (Pune Mahanagarpalika) | ,5,5702.39,5702.39,5702.39,5702.39,61380.0
+Mulshi,Bavadhan Bk,,Bavadhan Bk | ,5,7875.4,7724.152,6981.67,8091.86,84770.0
+Mulshi,Bavadhan KhurdTa. Mulshi,,Bavadhan KhurdTa. Mulshi | ,4,7539.09,6948.6900000000005,4696.25,8020.33,81150.0
+Mulshi,Mahalunge Nawayne Samavisht (Pune Mahanagarpaliak),,Mahalunge Nawayne Samavisht (Pune Mahanagarpaliak) | ,5,6334.14,6359.778,5405.1,7159.12,68180.0
+Mulshi,Punavale,,Punavale | ,5,6199.43,5850.668,4802.16,6349.93,66730.0
+Mulshi,Tathavade,,Tathavade | ,5,6504.15,6304.966,5717.26,6656.51,70010.0
+Mulshi,Thergaon,,Thergaon | ,2,7290.105,7290.105,6787.5,7792.71,78470.0
+Mulshi,Wakad,,Wakad | ,4,7098.264999999999,6618.4175,4599.63,7677.51,76405.0
+Purandar,Mauje : Jejuri,,Mauje : Jejuri | ,5,2282.63,2353.05,2235.25,2527.89,24570.0
+Purandar,Mauje: Saswad,,Mauje: Saswad | ,5,2500.95,2520.2760000000003,2349.52,2751.79,26920.0
+Shirur,Shirur Nagarpalika,,Shirur Nagarpalika | ,5,3046.29,3082.8959999999997,2786.16,3416.98,32790.0

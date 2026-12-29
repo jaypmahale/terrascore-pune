@@ -1,0 +1,39 @@
+# Node / Vite build artifacts & secrets
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Python caches & virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Heavy local vector DB & temporary Ollama / lookup caches
+Pune_Project/chroma_pune_db/
+Pune_Project/cache/f286e24f6839bd2c9d1691c4557c46a6272fa58a.json
+
+# Heavy >10MB raw datasets (exceeds GitHub 100MB single-file limit)
+Pune_Project/L2_Hazard/Groundwater/*.csv*
+Pune_Project/L2_Hazard/Rainfall/*.nc
+Pune_Project/L2_Hazard/Flood_Rivers/*.pdf
+Pune_Project/L2_Hazard/AirQuality/Kaggle_AQI/
+Pune_Project/L4_Infra/*.zip
+
+# Intermediate Market CSVs/XLSX builds (keep final predictions, XGBoost model, MahaRERA & shap charts)
+Pune_Project/L3_Market/*.docx
+Pune_Project/L3_Market/*.xlsx
+Pune_Project/L3_Market/*.csv*
+!Pune_Project/L3_Market/PUNE_FINAL_PREDICTIONS.csv
+!Pune_Project/L3_Market/maharera_pune.csv
+!Pune_Project/L3_Market/builder_risk_processed.csv
+
+# Exclude older superseded Word draft; keep Master Docs & Formulas Reference tracked
+TERRASCORE_Complete_Project_Guide.docx
+
+# Third-party cloned scraper sub-repositories (with embedded .git folders; outputs already stored in L3_Market/)
+Pune_Project/mahaRERA-explorer/
+Pune_Project/playwright-igr-automation-engine/
+Pune_Project/.txt
