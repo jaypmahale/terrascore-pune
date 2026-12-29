@@ -15,6 +15,7 @@ import type {
 } from '../types/terrascore';
 
 const CONFIGURED_API = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.trim().replace(/\/$/, '');
+const IS_REMOTE_API = Boolean(CONFIGURED_API && !/^https?:\/\/(localhost|127\.0\.0\.1)/i.test(CONFIGURED_API));
 
 export const API_BASE_URL =
   CONFIGURED_API || (import.meta.env.DEV ? '/backend' : 'http://127.0.0.1:8000');
@@ -55,7 +56,8 @@ async function tryBackendFetch<T>(
   options?: RequestInit,
   timeoutMs = 4500
 ): Promise<T | null> {
-  const primary = await fetchWithTimeout<T>(API_BASE_URL, path, options, timeoutMs);
+  const effectiveTimeout = IS_REMOTE_API ? Math.max(timeoutMs, 35000) : timeoutMs;
+  const primary = await fetchWithTimeout<T>(API_BASE_URL, path, options, effectiveTimeout);
   if (primary.ok) return primary.data;
   if (!primary.timedOut && API_BASE_URL === '/backend') {
     const secondary = await fetchWithTimeout<T>('http://127.0.0.1:8000', path, options, timeoutMs);
@@ -224,7 +226,7 @@ export const terrascoreApi = {
       model: 'llama3.2:1b',
       retrievalMode: 'OFFLINE',
       answer:
-        'Cannot reach the Pune_Project FastAPI RAG endpoint at http://127.0.0.1:8000. Start `uvicorn main:app --reload --port 8000` in Pune_Project (and `ollama serve` for Llama 3.2 synthesis).',
+        `Cannot reach the Pune_Project FastAPI RAG endpoint at ${this.getBaseUrl()}. If hosted on a free cloud tier, wait ~30 seconds for wake-up and retry (or start \`uvicorn main:app --reload --port 8000\` locally).`,
       analyticalNotes: [],
       sources: [],
     };
