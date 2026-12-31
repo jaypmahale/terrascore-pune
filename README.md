@@ -1,7 +1,9 @@
 # TERRASCORE — Geospatial Real-Estate & Water Intelligence Platform (Pune Pilot)
 
-> **Live Web App:** **https://terrascore-pune.vercel.app**
-> **Live API Health:** **https://terrascore-pune-api.onrender.com/health**
+> **Live Website:** **https://terrascore-pune.vercel.app**  
+> **Live API Health:** **https://terrascore-pune-api.onrender.com/health**  
+> **Presentation Deck:** [TERRASCORE_Presentation.pdf](./TERRASCORE_Presentation.pdf) · [TERRASCORE_Presentation.pptx](./TERRASCORE_Presentation.pptx)  
+> **Team DS Nexus** (*CodeSolstice · The Debugging Society, NSUT · Theme: Decode the Boring*): Jay Mahale, Dhanashri Kotawar, Anushka Kapale, Soundarya Jibhkate
 >
 > *Note for evaluators: The FastAPI + XGBoost backend runs on Render's free tier and sleeps after 15 minutes of inactivity. Allow ~30–40 seconds on the very first visit for live ML valuation and RAG endpoints to wake up.*
 
@@ -76,6 +78,8 @@ terrascore/
 │   ├── L3_Market/                        # PUNE_FINAL_PREDICTIONS.csv, xgb_model.joblib, MahaRERA
 │   └── L5_Socio_Civic/                   # census_2011.csv (160 PMC Census wards)
 │
+├── TERRASCORE_Presentation.pdf                   # Hackathon pitch deck (PDF format)
+├── TERRASCORE_Presentation.pptx                  # Hackathon pitch deck (PowerPoint format)
 ├── TERRASCORE_Master_Project_Documentation.docx  # Complete walkthrough & data lineage guide
 ├── TERRASCORE_Formulas_Reference.docx            # All 17 visual rendered math & ML equations
 ├── .env.example                          # Frontend environment variable template
