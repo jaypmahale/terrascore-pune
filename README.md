@@ -1,5 +1,10 @@
 # TERRASCORE — Geospatial Real-Estate & Water Intelligence Platform (Pune Pilot)
 
+> **Live Web App:** **https://terrascore-pune.vercel.app**
+> **Live API Health:** **https://terrascore-pune-api.onrender.com/health**
+>
+> *Note for evaluators: The FastAPI + XGBoost backend runs on Render's free tier and sleeps after 15 minutes of inactivity. Allow ~30–40 seconds on the very first visit for live ML valuation and RAG endpoints to wake up.*
+
 **TERRASCORE** is a geospatial decision-support and property valuation platform piloted across **10 key localities in Pune, Maharashtra** (`Kothrud`, `Baner`, `Hadapsar`, `Wagholi`, `Viman Nagar`, `Hinjewadi`, `Kharadi`, `Aundh`, `Katraj`, `Yerwada`) covering **2,400 tracked residential listings** and **124 municipal electoral wards (PMC 2022 + PCMC)**.
 
 Rather than acting as a conventional listing portal, TERRASCORE answers four pre-investment questions using environmental risk modeling, explainable machine learning, OLS forecasting, and Hybrid RAG:
